@@ -1,0 +1,6 @@
+{
+  "name": "ViridiFlux",
+  "description": "Biotechnology-oriented sustainability platform to calculate data-centre water consumption, compare cooling technologies, and explore Natural Deep Eutectic Solvents (NADES) thermophysical properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
