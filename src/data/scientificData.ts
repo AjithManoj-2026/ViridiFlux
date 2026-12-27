@@ -8,12 +8,15 @@ import {
   ReferenceItem,
 } from '../types/viridiflux';
 
-export const ASSETS = {
-  heroCoolingLab: '/src/assets/images/hero_cooling_lab_1798182357343.jpg',
-  nadesGlassSamples: '/src/assets/images/nades_glass_samples_1798182358499.jpg',
-  coolingManifoldDetail: '/src/assets/images/cooling_manifold_detail_1798182357411.jpg',
-} as const;
+import heroCoolingLab from '../assets/images/hero_cooling_lab_1798182357343.jpg';
+import nadesGlassSamples from '../assets/images/nades_glass_samples_1798182358499.jpg';
+import coolingManifoldDetail from '../assets/images/cooling_manifold_detail_1798182357411.jpg';
 
+export const ASSETS = {
+  heroCoolingLab,
+  nadesGlassSamples,
+  coolingManifoldDetail,
+} as const;
 export const DEFAULT_FACILITY: FacilityConfig = {
   servers: 1200,
   itPowerKw: 1000,
